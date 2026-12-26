@@ -2,7 +2,8 @@
   "name": "aritra-portfolio",
   "private": true,
   "scripts": {
-    "build": "esbuild scene.js --bundle --minify --format=iife --target=es2020 --outfile=assets/scene.bundle.js"
+    "bundle": "esbuild scene.js --bundle --minify --format=iife --target=es2020 --outfile=assets/scene.bundle.js",
+    "build": "npm run bundle && node build.mjs"
   },
   "dependencies": {
     "esbuild": "^0.28.2",
