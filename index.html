@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aritra Naharay builds backend systems, DevOps pipelines, and source-grounded AI applications.">
+  <title>Aritra Naharay: Backend, DevOps & AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;500;700;900&family=Silkscreen:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css?v=12">
+  <script defer src="./script.js?v=4"></script>
+  <script defer src="./assets/scene.bundle.js?v=11"></script>
+</head>
+<body class="crt-on">
+  <a class="skip-link" href="#main">Skip to work</a>
+  <header class="site-header">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a class="wordmark" href="#top" aria-label="Aritra Naharay, back to top">AN</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#work">Work</a><a href="#experience">Experience</a><a href="#stack">Stack</a>
+      </nav>
+      <div class="header-actions"><button id="crt-toggle" class="header-crt" type="button" aria-pressed="true">CRT on</button><a class="header-contact" href="mailto:aritranaharay@gmail.com">Get in touch</a></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-echo" aria-hidden="true">NAHARAY</div>
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <h1 id="hero-title">Aritra<br>Naharay</h1>
+          <p>Backend systems, DevOps, and AI applications built for real scale.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:aritranaharay@gmail.com">Start a conversation</a>
+            <a class="text-link" href="./assets/Aritra_Naharay_Resume.pdf" download>Download résumé</a>
+          </div>
+        </div>
+        <div class="system-console" aria-label="Explore Aritra's engineering focus">
+          <div class="console-top"><span>System map</span><button id="scene-motion-toggle" class="scene-motion-toggle motion-switch" type="button" role="switch" aria-checked="true" aria-label="System motion"><span>Motion</span><span class="motion-switch-track" aria-hidden="true"><span class="motion-switch-thumb"></span></span></button></div>
+          <div class="scene-viewport" id="scene-viewport">
+            <canvas id="systems-canvas" class="scene-canvas" aria-hidden="true"></canvas>
+            <div class="scene-fallback"><span>FastAPI</span><span>WebSockets</span><span>Celery</span><span>Redis</span><span>MongoDB</span><span>Neo4j</span><span>LangGraph</span><span>Docker</span><span>GitHub Actions</span></div>
+            <span class="scene-hint">Drag the system. Select a node.</span>
+            <span class="scene-tooltip" id="scene-tooltip" aria-hidden="true"></span>
+          </div>
+          <div class="node-readout" aria-live="polite">
+            <strong id="node-readout-name">FastAPI</strong>
+            <details id="node-picker" class="node-picker">
+              <summary class="node-picker-trigger"><span class="visually-hidden">Choose a system node: </span><span id="node-picker-label">FastAPI</span></summary>
+              <div class="node-picker-menu" role="group" aria-label="Technology nodes">
+                <button class="node-option" type="button" aria-pressed="true">FastAPI</button>
+                <button class="node-option" type="button" aria-pressed="false">WebSockets</button>
+                <button class="node-option" type="button" aria-pressed="false">Celery</button>
+                <button class="node-option" type="button" aria-pressed="false">Redis</button>
+                <button class="node-option" type="button" aria-pressed="false">MongoDB</button>
+                <button class="node-option" type="button" aria-pressed="false">Neo4j</button>
+                <button class="node-option" type="button" aria-pressed="false">LangGraph</button>
+                <button class="node-option" type="button" aria-pressed="false">Docker</button>
+                <button class="node-option" type="button" aria-pressed="false">GitHub Actions</button>
+              </div>
+            </details>
+            <span id="node-readout-detail">Microservices serving 200,000+ daily active users.</span>
+          </div>
+          <div class="console-body">
+            <div class="console-stage">200,000<span>+</span></div>
+            <p class="console-caption">Daily active users served by platforms Aritra helps build.</p>
+            <div class="system-tabs" role="tablist" aria-label="Engineering focus">
+              <button class="system-tab is-active" type="button" role="tab" id="tab-api" aria-controls="panel-api" aria-selected="true" tabindex="0">APIs</button>
+              <button class="system-tab" type="button" role="tab" id="tab-queues" aria-controls="panel-queues" aria-selected="false" tabindex="-1">Queues</button>
+              <button class="system-tab" type="button" role="tab" id="tab-data" aria-controls="panel-data" aria-selected="false" tabindex="-1">Data</button>
+              <button class="system-tab" type="button" role="tab" id="tab-release" aria-controls="panel-release" aria-selected="false" tabindex="-1">Releases</button>
+            </div>
+            <div class="system-panel" role="tabpanel" id="panel-api" aria-labelledby="tab-api"><strong>Low-latency services</strong><span>FastAPI, Express.js, REST and WebSockets for live learning workflows.</span></div>
+            <div class="system-panel" role="tabpanel" id="panel-queues" aria-labelledby="tab-queues"><strong>Work off the main thread</strong><span>Celery and Redis handle reports and notifications while APIs stay responsive.</span></div>
+            <div class="system-panel" role="tabpanel" id="panel-data" aria-labelledby="tab-data"><strong>Queries built for traffic</strong><span>MongoDB aggregation, compound indexes and Redis caching reduce p95 latency.</span></div>
+            <div class="system-panel" role="tabpanel" id="panel-release" aria-labelledby="tab-release"><strong>Safer production changes</strong><span>Health-checked rolling updates and rollback-safe CI/CD on Linux.</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-foot container"><span>Gurugram, India</span><a href="#work">Explore selected work</a></div>
+    </section>
+
+    <section class="work-section section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-heading"><h2 id="work-title">Systems in the wild</h2></div>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter is-active" data-filter="all" type="button" aria-pressed="true">All work</button>
+          <button class="filter" data-filter="ai" type="button" aria-pressed="false">AI</button>
+          <button class="filter" data-filter="platform" type="button" aria-pressed="false">Platforms</button>
+        </div>
+        <div class="work-grid"><div class="project-list">
+          <article class="project project-featured" data-category="ai">
+            <div class="project-main"><div><h3>Enterprise Knowledge Agent</h3><p>Source-grounded answers with citations and policy comparison across multiple file types.</p><div class="project-tags"><span>FastAPI</span><span>Neo4j</span><span>LangGraph</span></div></div></div>
+            <div class="project-actions"><button class="project-inspect" type="button" aria-pressed="true">Inspect system</button><a class="project-link" href="https://github.com/AritraNa/enterprise-knowledge-agent" target="_blank" rel="noopener noreferrer" aria-label="View Enterprise Knowledge Agent on GitHub">View repository</a></div>
+          </article>
+          <article class="project" data-category="platform">
+            <div class="project-main"><div><h3>K12 Schools</h3><p>LMS services for access, live classes, report cards, and payments.</p><div class="project-tags"><span>FastAPI</span><span>MongoDB</span><span>Redis</span></div></div></div>
+            <div class="project-actions"><button class="project-inspect" type="button" aria-pressed="false">Inspect system</button><span class="project-kind">Enterprise LMS</span></div>
+          </article>
+          <article class="project" data-category="platform">
+            <div class="project-main"><div><h3>Edu Global Tuitions</h3><p>Tutor matching and scheduling with Redis-cached availability.</p><div class="project-tags"><span>FastAPI</span><span>Express.js</span><span>Redis</span></div></div></div>
+            <div class="project-actions"><button class="project-inspect" type="button" aria-pressed="false">Inspect system</button><span class="project-kind">Scheduling engine</span></div>
+          </article>
+          <article class="project" data-category="platform">
+            <div class="project-main"><div><h3>EduXll</h3><p>Modular services for classes, assignments, announcements, and courseware.</p><div class="project-tags"><span>Node.js</span><span>Docker</span><span>GitHub Actions</span></div></div></div>
+            <div class="project-actions"><button class="project-inspect" type="button" aria-pressed="false">Inspect system</button><span class="project-kind">EdTech platform</span></div>
+          </article>
+        </div><aside class="project-scanner" aria-label="Project system inspection">
+          <div class="scanner-head"><span>System inspection</span><span id="scanner-index">01 / 04</span></div>
+          <div class="scanner-display">
+            <span class="scanner-orbit orbit-one" aria-hidden="true"></span><span class="scanner-orbit orbit-two" aria-hidden="true"></span>
+            <div class="scanner-title"><h3 id="scanner-title">Enterprise Knowledge Agent</h3></div>
+            <div class="scanner-route" aria-label="System flow">
+              <button class="scanner-node is-active" type="button" aria-pressed="true"><span class="scanner-node-number">01</span><strong>Documents</strong></button>
+              <button class="scanner-node" type="button" aria-pressed="false"><span class="scanner-node-number">02</span><strong>Retrieval</strong></button>
+              <button class="scanner-node" type="button" aria-pressed="false"><span class="scanner-node-number">03</span><strong>Answers</strong></button>
+            </div>
+            <div class="scanner-readout" aria-live="polite"><span id="scanner-stage">Documents / input</span><p id="scanner-detail">PDFs, Office files, web pages, and spreadsheets become searchable sources.</p></div>
+          </div>
+          <div class="scanner-foot"><span>Explore projects</span><span class="scanner-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+        </aside></div>
+        <p class="filter-empty" id="filter-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="experience-section section" id="experience" aria-labelledby="experience-title">
+      <div class="container experience-grid">
+        <div class="experience-intro"><h2 id="experience-title">Built for the live wire</h2><p>Aritra builds education services at Edovu Ventures.</p><a class="text-link" href="https://www.linkedin.com/in/aritra-naharay-12b21b218/" target="_blank" rel="noopener noreferrer">See LinkedIn profile</a></div>
+        <div class="experience-detail"><div class="experience-line"><strong>Software Developer</strong><span>Edovu Ventures</span><time datetime="2024-03">March 2024 to present</time></div><div class="experience-transmission"><span>Production signal</span><strong>200,000<span>+</span></strong><span>daily active users</span></div><ul><li>Architected FastAPI and Express.js microservices supporting 200,000+ daily active users.</li><li>Moved heavy jobs to Celery and Redis queues to keep primary APIs responsive.</li><li>Automated rolling releases with health checks and safe rollback paths.</li><li>Partnered with product teams on APIs, contributing to a 15% rise in user retention.</li></ul></div>
+      </div>
+    </section>
+
+    <section class="stack-section section" id="stack" aria-labelledby="stack-title">
+      <div class="container"><div class="section-heading"><h2 id="stack-title">From request to release</h2></div>
+        <div class="stack-layers">
+          <details class="stack-layer" open><summary><span class="layer-number">01</span><strong>Build the service</strong><span class="layer-preview">APIs and live workflows</span><span class="layer-icon" aria-hidden="true"></span></summary><div class="layer-body"><p>Python, FastAPI, Node.js, Express.js, WebSockets, Celery, Redis</p><span>Applied to K12 Schools and Edu Global Tuitions</span></div></details>
+          <details class="stack-layer"><summary><span class="layer-number">02</span><strong>Make data useful</strong><span class="layer-preview">Retrieval and reasoning</span><span class="layer-icon" aria-hidden="true"></span></summary><div class="layer-body"><p>MongoDB, Neo4j, vector search, RAG, LangGraph, LangChain, Ollama</p><span>Applied to Enterprise Knowledge Agent</span></div></details>
+          <details class="stack-layer"><summary><span class="layer-number">03</span><strong>Keep it running</strong><span class="layer-preview">Releases and recovery</span><span class="layer-icon" aria-hidden="true"></span></summary><div class="layer-body"><p>Docker, GitHub Actions, Linux, CI/CD, automated testing, safe rollbacks</p><span>Applied to EduXll and rolling releases</span></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section" id="about" aria-labelledby="about-title"><div class="container about-grid"><h2 id="about-title">From circuits to systems</h2><div><p>Aritra studied Electronics and Communications at Calcutta Institute of Engineering and Management and EV embedded systems at Skill-Lync.</p><p>Now he builds distributed services, live learning products, and source-grounded AI.</p></div></div></section>
+
+    <section class="contact-section section" id="contact" aria-labelledby="contact-title"><div class="container contact-grid"><div><h2 id="contact-title">Have a hard problem?</h2><p>Let’s build reliable systems and grounded AI.</p></div><div class="contact-actions"><a class="btn btn-primary" href="mailto:aritranaharay@gmail.com">Email Aritra</a><a class="text-link" href="tel:+919599904224">+91 9599904224</a></div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid"><span class="footer-name">Aritra Naharay</span><div class="footer-links"><a href="mailto:aritranaharay@gmail.com">Email</a><a href="https://www.linkedin.com/in/aritra-naharay-12b21b218/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/AritraNa" target="_blank" rel="noopener noreferrer">GitHub</a><a href="./assets/Aritra_Naharay_Resume.pdf" download>Résumé</a></div><span class="footer-location">Gurugram, Haryana</span></div></footer>
+</body>
+</html>

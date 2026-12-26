@@ -1,0 +1,28 @@
+[
+ {
+  "shape": "Project index",
+  "theme": "arcade adapted to reference UI",
+  "axes": "dark/grotesk-heavy/chromatic-ember",
+  "hero": "Oversized name beside live systems panel",
+  "nav": "compact bar with progress line",
+  "footer": "mast",
+  "imagery": "procedural Three.js topology and system data",
+  "photos": [],
+  "entry": "resume portfolio",
+  "fingerprint": "oversized-name-project-grid-draggable-system-topology-crt",
+  "sections": [
+   "Hero",
+   "Project index",
+   "Experience",
+   "Stack",
+   "Education",
+   "Contact",
+   "Footer"
+  ],
+  "signature": "interactive system map",
+  "waived": [],
+  "prompt": "retro 80s cyberpunk interactive portfolio from Aritra Naharay resume; visual inspiration from bdbose.in only",
+  "date": "2026-12-24",
+  "mode": "build"
+ }
+]
